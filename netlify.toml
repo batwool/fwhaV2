@@ -1,0 +1,6 @@
+# Deploy the plain HTML/CSS site in /site (no build step).
+# This overrides the build settings in the Netlify dashboard.
+# To go back to the React app, delete this file.
+[build]
+  publish = "site"
+  command = "echo 'Static site: no build step'"
